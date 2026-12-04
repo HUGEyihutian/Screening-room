@@ -1,7 +1,10 @@
 {
   "ok": true,
   "canWrite": true,
-  "wrote": 0,
-  "films": 75,
-  "notes": []
+  "wrote": 1,
+  "films": 76,
+  "notes": [
+    "🔎 《用心棒》→ tt0055630",
+    "✍️ 《用心棒》补齐：原名、简介、IMDb"
+  ]
 }
